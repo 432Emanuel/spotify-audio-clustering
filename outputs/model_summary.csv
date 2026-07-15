@@ -1,0 +1,7 @@
+metric,value,scope,note
+original_dataset_rows,5235,Original course evidence,"Private course dataset, not redistributed in this repository."
+original_final_model,Bisecting K-Means,Original course evidence,Selected workflow retained for the public showcase.
+original_final_clusters,10,Original course evidence,Ten-cluster exploratory catalogue segmentation.
+original_final_silhouette,0.2302,Original course evidence,Modest separation; not a measure of playlist enjoyment.
+original_dbscan_noise_share_percent,66.38,Original course evidence,Used as a contrast result for the tested density-based setup.
+public_demo_data,Synthetic,Public reproducible demo,Synthetic records support dashboard and notebook execution without redistributing course data.

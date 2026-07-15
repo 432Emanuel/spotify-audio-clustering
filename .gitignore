@@ -4,6 +4,9 @@ __pycache__/
 *.pyo
 *.pyd
 .python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -20,3 +23,19 @@ env/
 
 # Local outputs
 *.log
+archive/
+data/private/
+data/private_*.csv
+data/private_*.parquet
+outputs/tmp/
+*.tmp
+*.bak
+
+# Secrets
+.env
+.env.*
+secrets.toml
+
+# Keep course data out of the public repo surface
+data/spotify_5000_songs.csv
+dashboard/data/
